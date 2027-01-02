@@ -361,6 +361,11 @@
     },
     "success": {
       "created": "Article à acheter créé avec succès"
+    },
+    "PushNotifications": {
+      "itemToBuyCreatedTitle": "Liste de courses mise à jour",
+      "itemToBuyCreatedBody": "Un nouvel article a été ajouté à votre liste de courses : {item}.",
+      "itemToBuyCreatedBodyByUser": "{user} a ajouté {item} à votre liste de courses."
     }
   },
   "ItemCategory": {
